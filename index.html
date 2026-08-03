@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 6 Months ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:url("background.jpg") no-repeat center center/cover;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+
+.container{
+    text-align:center;
+    backdrop-filter:blur(5px);
+    background:rgba(255,255,255,0.12);
+    padding:35px;
+    border-radius:25px;
+    width:90%;
+    max-width:700px;
+    box-shadow:0 0 30px rgba(0,0,0,.3);
+}
+
+.photo{
+    width:320px;
+    max-width:90%;
+    border-radius:20px;
+    border:6px solid white;
+    box-shadow:0 0 25px rgba(255,255,255,.6);
+    animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+    100%{transform:translateY(0);}
+}
+
+p{
+    margin-top:25px;
+    color:white;
+    font-size:20px;
+    line-height:1.8;
+    text-shadow:2px 2px 5px black;
+    font-weight:bold;
+}
+
+button{
+    margin-top:25px;
+    padding:16px 35px;
+    font-size:20px;
+    border:none;
+    border-radius:50px;
+    background:#ff4d88;
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+    box-shadow:0 0 20px #ff4d88;
+}
+
+button:hover{
+    transform:scale(1.08);
+}
+
+.star{
+    position:fixed;
+    color:gold;
+    font-size:25px;
+    pointer-events:none;
+    animation:pop 2.5s linear forwards;
+}
+
+@keyframes pop{
+    0%{
+        opacity:1;
+        transform:translateY(0) scale(0);
+    }
+    30%{
+        transform:translateY(-40px) scale(1.5);
+    }
+    100%{
+        opacity:0;
+        transform:translateY(-250px) rotate(360deg) scale(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="couple.jpg" class="photo">
+
+<p>
+HAPPY 6 monthss janeman ❤️<br><br>
+
+i loveee youuuu so muchhhhhh andd i misss you so muchhhh tumare sath rehke mujhe bhit bhott acha lagta tumale sath to 6 mahine ky 60 rene hai mujhee i lovee you so muchhhhh half year❤️❤️❤️ so prouddd of youuu babyyyy i lovee you so much
+</p>
+
+<button onclick="love()">
+I Lovee You Moreeeee Baby ❤️
+</button>
+
+</div>
+
+<script>
+
+function love(){
+
+for(let i=0;i<120;i++){
+
+let star=document.createElement("div");
+
+star.className="star";
+
+star.innerHTML=Math.random()>0.5?"⭐":"❤️";
+
+star.style.left=Math.random()*100+"vw";
+
+star.style.top=Math.random()*100+"vh";
+
+star.style.fontSize=(15+Math.random()*30)+"px";
+
+star.style.animationDuration=(2+Math.random()*2)+"s";
+
+document.body.appendChild(star);
+
+setTimeout(()=>{
+star.remove();
+},4000);
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
